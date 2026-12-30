@@ -1,4 +1,4 @@
+--extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
 streamlit
-torch
-transformers
-torchvision
+huggingface-hub
+llama-cpp-python
